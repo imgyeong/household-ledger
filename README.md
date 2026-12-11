@@ -1,6 +1,6 @@
-# 💰 나의 가계부 (Household Ledger)
+# 나의 가계부 (Household Ledger)
 
-> 문제해결및실습: JAVA (009956-004) 개인 프로젝트 — 추천 주제 ② **개인 가계부 프로그램**
+> 문제해결및실습: JAVA (009956-004) 개인 프로젝트 — **개인 가계부 프로그램**
 
 수입·지출을 기록하고, 카테고리·기간·키워드로 검색하며, 월별 합계와 카테고리별 통계를 확인할 수 있는 **Java 콘솔 응용프로그램**입니다. 모든 데이터는 CSV 파일에 자동 저장되어 다시 실행해도 그대로 남아 있습니다.
 
@@ -54,7 +54,7 @@ javac -version
 
 ### 4-1. 소스 받기
 ```bash
-git clone https://github.com/<본인 GitHub ID>/household-ledger.git
+git clone https://github.com/imgyeong/household-ledger.git
 cd household-ledger
 ```
 (또는 GitHub에서 **Code → Download ZIP** 후 압축 해제한 폴더로 이동)
